@@ -57,6 +57,11 @@ pytest --cov=py_momo_sdk --cov-report=term-missing
 
 The coverage threshold is **90%** minimum.
 
+## Authorship and provider policy
+
+- **Human authorship only:** This is a financial and payments SDK. Every commit must be authored and reviewed by a human contributor. Automated bot commits (such as Dependabot) and AI `Co-Authored-By:` trailers (for example Claude Code, Copilot, or similar tools) are rejected in CI so contributor attribution remains strictly human.
+- **External payment adapters:** Core providers focus on established African mobile money rails and regional payment gateways. Third-party, experimental, or non-mobile-money integrations should be published as standalone packages using the `py_momo_sdk.providers` entry-point group.
+
 ## Code of conduct
 
 Participation in this repository is governed by the [Code of Conduct](CODE_OF_CONDUCT.md). Report unacceptable behavior to `info@aiforuganda.org`.

@@ -28,4 +28,5 @@ Describe the tests added or updated and summarize local check results.
 - [ ] Security checks pass with zero findings (`bandit -r py_momo_sdk/ -ll`, `pip-audit --skip-editable --desc`) and no secrets leak in `repr`, logs, or exceptions
 - [ ] Unit and integration tests use `pytest-httpx` (no live network requests) and `pytest --cov=py_momo_sdk` meets the 90% minimum threshold
 - [ ] Documentation is updated where public APIs or exports changed and `mkdocs build --strict` passes
+- [ ] All commits are human-authored with no bot accounts or AI `Co-Authored-By:` trailers
 - [ ] No version bump was made unless this pull request is an explicit release preparation PR
